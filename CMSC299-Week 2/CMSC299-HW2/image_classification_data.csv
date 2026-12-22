@@ -1,0 +1,11 @@
+width,height,color_channels,brightness,label
+640,480,3,0.8,landscape
+1920,1080,3,0.6,portrait
+800,600,3,0.9,landscape
+1080,1920,3,0.7,portrait
+1024,768,3,0.85,landscape
+720,1280,3,0.65,portrait
+1280,720,3,0.75,landscape
+1200,1600,3,0.7,portrait
+1600,900,3,0.8,landscape
+900,1600,3,0.68,portrait
